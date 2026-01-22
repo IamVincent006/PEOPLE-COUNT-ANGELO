@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>People Count Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<nav class="navbar">
+  <div class="logo">The Sentinel Automation and Security Solutions Inc.</div>
+
+  <div class="nav-menu">
+    <a href="http://www.thesentinelautomation.com/index.php">Home</a>
+    <span>|</span>
+    <a href="http://127.0.0.1:5500/index.html#">People Count</a>
+    <span>|</span>
+    <a href="http://www.thesentinelautomation.com/projects.php">Projects</a>
+    <span>|</span>
+    <a href="http://www.thesentinelautomation.com/products.php">Systems & Services</a>
+    <span>|</span>
+    <a href="http://www.thesentinelautomation.com/about.php">About Us</a>
+    <span>|</span>
+    <a href="http://www.thesentinelautomation.com/contact-us.php">Contact Us</a>
+  </div>
+</nav>
+
+<!-- SUB NAV -->
+<div class="sub-nav">
+  <button class="tab active" data-tab="summary">Department Summary</button>
+  <button class="tab" data-tab="analytics">Daily Analytics</button>
+</div>
+
+<div class="container">
+
+<!-- ================= DEPARTMENT SUMMARY ================= -->
+<section class="card tab-content active" id="summary">
+
+  <div class="section-header">
+    <h2>Employee Count by Department</h2>
+    <div class="section-datetime" id="dtSummary"></div>
+  </div>
+
+  <div class="summary-layout">
+
+    <!-- LEFT -->
+    <div>
+      <div class="people-count-card">
+        <div class="pc-label">People Count (Today)</div>
+        <div class="pc-value" id="peopleCountToday">0</div>
+      </div>
+
+      <!-- FILTER -->
+      <div class="filter">
+        <button class="filter-btn" id="filterToggle">Filter Departments ▼</button>
+        <div class="filter-dropdown" id="departmentFilter"></div>
+      </div>
+
+      <table class="grid-table">
+        <thead>
+          <tr>
+            <th>No.</th>
+            <th>Department</th>
+            <th>Occupancy %</th>
+            <th>In</th>
+          </tr>
+        </thead>
+        <tbody id="deptTable"></tbody>
+      </table>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="daily-right">
+      <h3>TOTAL SUMMARY OF ACTIVE EMPLOYEES</h3>
+      <table class="grid-table">
+        <thead>
+          <tr>
+            <th>No.</th>
+            <th>Department</th>
+            <th>Employees</th>
+          </tr>
+        </thead>
+        <tbody id="totalSummaryTable"></tbody>
+      </table>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= DAILY ANALYTICS ================= -->
+<section class="card tab-content" id="analytics">
+
+  <div class="section-header">
+    <h2>Daily Attendance Analytics</h2>
+    <div class="section-datetime" id="dtAnalytics"></div>
+  </div>
+
+  <div class="analytics-grid">
+
+    <div>
+      <label>Select Date</label>
+      <input type="date" id="datePicker">
+
+      <table class="grid-table">
+        <thead>
+          <tr>
+            <th>No.</th>
+            <th>Department</th>
+            <th>Occupancy %</th>
+            <th>In</th>
+          </tr>
+        </thead>
+        <tbody id="attendanceTable"></tbody>
+      </table>
+
+      <div class="analytics-total">
+        <strong>Total Present:</strong>
+        <span id="analyticsTotal">0</span>
+      </div>
+    </div>
+
+    <div class="daily-right">
+      <h3>TOTAL SUMMARY OF ACTIVE EMPLOYEES</h3>
+      <table class="grid-table">
+        <thead>
+          <tr>
+            <th>No.</th>
+            <th>Department</th>
+            <th>Employees</th>
+          </tr>
+        </thead>
+        <tbody id="totalSummaryTableAnalytics"></tbody>
+      </table>
+    </div>
+
+  </div>
+</section>
+
+</div>
+
+<footer class="footer">
+  Copyright © 2020 The Sentinel Automation and Security Inc. All Rights Reserved.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

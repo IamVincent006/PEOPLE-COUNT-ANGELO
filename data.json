@@ -1,0 +1,18 @@
+{
+  "attendanceByDate": {
+    "2026-01-22": {
+      "Engineering": 25,
+      "Human Resources": 4,
+      "Marketing": 4,
+      "Finance": 7,
+      "IT": 5
+    },
+    "2026-01-21": {
+      "Engineering": 22,
+      "Human Resources": 5,
+      "Marketing": 3,
+      "Finance": 6,
+      "IT": 4
+    }
+  }
+}
